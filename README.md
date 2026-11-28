@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⬡ dx11-overlay
+# ⬡ dx11-overlay .
 
 **A clean, external DirectX 11 overlay for Windows.**
 
