@@ -24,7 +24,7 @@
 
 ---
 
-## ✦ Overview
+## ✦ Overview.
 
 A self-contained DX11 overlay that attaches to a target process and renders
 an ImGui HUD on top of it. External by design: it reads state through
